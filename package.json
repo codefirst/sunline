@@ -19,7 +19,7 @@
     "bootstrap": "5.3.9"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.11",
+    "@biomejs/biome": "^2.6.12",
     "esbuild": "^0.28.2",
     "sass": "^2.3.0"
   }
